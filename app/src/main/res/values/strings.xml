@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cinnamon Calculator</string>
+    
+    <!-- Step 1 -->
+    <string name="step1_title">Step 1: Cinnamon Processing</string>
+    <string name="c4_cinnamon">C4 Cinnamon</string>
+    <string name="c5_cinnamon">C5 Cinnamon</string>
+    <string name="h1_cinnamon">H1 Cinnamon</string>
+    <string name="h2_cinnamon">H2 Cinnamon</string>
+    <string name="weight_hint">Weight (kg)</string>
+    <string name="price_hint">Price/kg</string>
+    <string name="tar_hint">Tar (kg)</string>
+    <string name="calculate_step1">Calculate Step 1</string>
+    
+    <!-- Step 2 -->
+    <string name="step2_title">Step 2: Team Expenses</string>
+    <string name="food_expense_hint">Food Expenses</string>
+    <string name="coconut_expense_hint">Coconut Expenses</string>
+    <string name="bills_hint">Bills</string>
+    <string name="transport_hint">Transport Costs</string>
+    <string name="others_hint">Other Expenses</string>
+    <string name="calculate_step2">Calculate Step 2</string>
+    
+    <!-- Step 3 -->
+    <string name="step3_title">Step 3: Team Configuration</string>
+    <string name="team_size_hint">Number of Team Members</string>
+    <string name="generate_team">Generate Team Members</string>
+    
+    <!-- Step 4 -->
+    <string name="step4_title">Step 4: Final Distribution</string>
+    <string name="calculate_final">Calculate Final Distribution</string>
+    
+    <!-- Team Member -->
+    <string name="member_name_hint">Name (optional)</string>
+    <string name="debt_hint">Debt Amount</string>
+    
+    <!-- General -->
+    <string name="reset_calculator">Reset Calculator</string>
+    <string name="header_title">Cinnamon Processor Calculator</string>
+    <string name="header_subtitle">Calculate and distribute team payments</string>
+</resources>
